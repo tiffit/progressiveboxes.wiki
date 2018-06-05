@@ -30,7 +30,7 @@ Only used if amount > 1. Whether or not the player can get the same loot item mu
 
 Rarity is used for upgrade crafting. If the rarity is -1, the item can not be crafted/used to craft. Rarities of all the bags in the crafting grid are added up and the output is a loot bag with the total combined rarity, if it exists.
 
-**loot** (LootData Array)
+**loot** ([LootData](https://github.com/tiffit/progressiveboxes/wiki/LootData) Array)
 
 This is an array of all of the loot items the box contains.
 
