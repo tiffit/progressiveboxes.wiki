@@ -1,7 +1,7 @@
 The loot data defines all the items the box can give and their rarity and requirements.
 
 # Fields:
-**item** (ItemData)
+**item** ([ItemData](https://github.com/tiffit/progressiveboxes/wiki/ItemData))
 
 This defines the actual item.
 
