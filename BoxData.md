@@ -34,7 +34,7 @@ Rarity is used for upgrade crafting. If the rarity is -1, the item can not be cr
 
 This is an array of all of the loot items the box contains.
 
-**requirements** (ReqData Array)
+**requirements** ([ReqData](https://github.com/tiffit/progressiveboxes/wiki/ReqData) Array)
 
 This is an array of all the requirements needed to open this box.
 
