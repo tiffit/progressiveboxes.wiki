@@ -38,14 +38,14 @@ This is an array of all of the loot items the box contains.
 
 This is an array of all the requirements needed to open this box.
 
-**dropchance** (DropData)
+**dropchance** ([DropData](https://github.com/tiffit/progressiveboxes/wiki/DropData))
 
 This defines the drop rate of this bag.
 
-**dropchance_player** (DropData)
+**dropchance_player** ([DropData](https://github.com/tiffit/progressiveboxes/wiki/DropData))
 
 If this is defined, this overrides dropchance if the entity was killed by a player.
 
-**dropchance_nonplayer** (DropData)
+**dropchance_nonplayer** ([DropData](https://github.com/tiffit/progressiveboxes/wiki/DropData))
 
 If this is defined, this overrides dropchance if the entity not killed by a player.
