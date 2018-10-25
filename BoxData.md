@@ -45,7 +45,3 @@ This defines the drop rate of this bag.
 **dropchance_player** ([DropData](https://github.com/tiffit/progressiveboxes/wiki/DropData))
 
 If this is defined, this overrides dropchance if the entity was killed by a player.
-
-**dropchance_nonplayer** ([DropData](https://github.com/tiffit/progressiveboxes/wiki/DropData))
-
-If this is defined, this overrides dropchance if the entity not killed by a player.
