@@ -19,4 +19,4 @@ Value for the requirement type. Examples:
 * worldage - "2"
 * betterquesting - "my cool quest"
 * gamestage - "stage 3"
-* reskillable - "agility:5"
+* reskillable - "reskillable:agility|5"
